@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Detail Seminar — Techno Nusantara</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="seminar">
+<header class="nav" id="nav"></header>
+<main id="main">
+<section class="sh" id="sh">
+  <a class="back" href="index.html#seminar">← Semua seminar</a>
+  <span class="tag" id="h-cat" style="display:block;width:max-content;margin-top:1rem"></span>
+  <h1 id="h-title"></h1><div class="meta" id="h-meta"></div><p class="lead" id="h-desc" style="margin:0"></p>
+  <div class="hb" id="h-bar"></div>
+</section>
+<section class="sec" id="jadwal">
+  <h2>Jadwal kegiatan</h2>
+  <div class="tabs" id="tabs"></div>
+  <div class="filters"><input type="search" id="cari" placeholder="Cari sesi atau pembicara…" aria-label="Cari sesi"></div>
+  <ul class="timeline" id="timeline"></ul>
+</section>
+<section class="sec alt"><h2>Pembicara</h2><div class="grid" id="speakers"></div></section>
+<section class="sec" id="tiket">
+  <h2>Pemesanan tiket</h2>
+  <div class="order">
+    <div><h3>1. Pilih jenis tiket</h3><div id="tickets" class="tickets"></div></div>
+    <form id="form" novalidate>
+      <h3>2. Data peserta</h3>
+      <label>Nama lengkap<input name="nama" autocomplete="name"><small class="err"></small></label>
+      <label>Email<input name="email" type="email" autocomplete="email"><small class="err"></small></label>
+      <label>No. WhatsApp<input name="hp" inputmode="tel" placeholder="08xxxxxxxxxx"><small class="err"></small></label>
+      <label>Instansi / kampus<input name="instansi"><small class="err"></small></label>
+      <label>Jumlah tiket<div class="qty"><button type="button" id="min">−</button><output id="qty">1</output><button type="button" id="plus">+</button></div></label>
+      <label>Kode promo<div class="promo"><input id="promo" placeholder="Coba: TEKNO10"><button type="button" id="apply" class="btn small">Pakai</button></div><small id="promo-msg"></small></label>
+      <div class="summary">
+        <div><span>Tiket</span><b id="s-tiket">—</b></div><div><span>Subtotal</span><b id="s-sub">Rp0</b></div>
+        <div><span>Diskon</span><b id="s-disc">−Rp0</b></div><div class="total"><span>Total</span><b id="s-total">Rp0</b></div>
+      </div>
+      <button class="btn primary full" type="submit">Lanjut ke pembayaran</button>
+    </form>
+  </div>
+</section>
+<section class="sec alt"><h2>Seminar lainnya</h2><div class="cards" id="others"></div></section>
+</main>
+<footer><p>© 2027 Techno Nusantara · Panitia Seminar Nasional Teknologi</p></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script></body></html>

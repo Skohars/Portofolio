@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pembayaran — TechSummit Nusantara</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="pay">
+<header class="nav" id="nav"></header>
+<main class="sec" id="main">
+  <h2>Pembayaran</h2>
+  <div class="order">
+    <div class="box2"><h3>Ringkasan pesanan</h3><div class="summary" id="sum"></div></div>
+    <div class="box2">
+      <h3>Pilih metode pembayaran</h3>
+      <div class="methods" id="methods"></div>
+      <div class="panel" id="p-qris" hidden>
+        <p>Scan QR ini dengan e-wallet atau m-banking</p>
+        <div class="qr"><canvas id="qr" width="29" height="29"></canvas></div>
+        <p class="big" id="q-total"></p>
+        <p class="exp">Berlaku <span id="q-time">15:00</span></p>
+        <button class="btn small" id="q-new" hidden>Buat QR baru</button>
+      </div>
+      <div class="panel" id="p-dana" hidden>
+        <p>Kirim ke nomor DANA panitia</p>
+        <div class="copyrow"><span class="big" id="d-num">0812-3456-7890</span><button class="btn small" id="d-copy" type="button">Salin</button></div>
+        <p>a.n. Techno Nusantara</p><p class="big" id="d-total"></p>
+        <label style="margin-top:1rem;text-align:left">Nomor DANA pengirim<input id="d-from" inputmode="tel" placeholder="08xxxxxxxxxx"><small class="err" id="d-err"></small></label>
+      </div>
+      <div class="panel" id="p-cash" hidden>
+        <p class="big" id="c-total"></p>
+        <p>Bayar tunai di loket panitia paling lambat 3 hari sebelum acara. Tunjukkan kode pesanan dari halaman Tiket Saya. Tiket berstatus <b>menunggu pembayaran</b> sampai kamu bayar.</p>
+      </div>
+      <button class="btn primary full" id="confirm" type="button">Konfirmasi pembayaran</button>
+      <p class="note">Ini simulasi untuk tugas kuliah: tidak ada uang yang benar-benar dipindahkan.</p>
+    </div>
+  </div>
+</main>
+<footer><p>© 2027 Techno Nusantara · Panitia Seminar Nasional Teknologi</p></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script></body></html>

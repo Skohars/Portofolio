@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Techno Nusantara — Seminar Teknologi Nasional</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="home">
+<header class="nav" id="nav"></header>
+<main>
+<section class="hero">
+  <div>
+    <p class="chip">Seminar Nasional Teknologi 2027</p>
+    <h1>Pilih seminar teknologi yang kamu butuhkan, pesan tiketnya dalam semenit</h1>
+    <p class="lead">Empat seminar di empat kota: AI, keamanan siber, startup, dan pengembangan web. Bayar lewat QRIS, DANA, atau cash di loket.</p>
+    <a href="#seminar" class="btn primary">Lihat semua seminar</a>
+  </div>
+  <div class="count">
+    <p>Seminar terdekat</p><h3 id="next-name">—</h3>
+    <div class="timer">
+      <div><b id="cd-d">00</b><span>hari</span></div><div><b id="cd-h">00</b><span>jam</span></div>
+      <div><b id="cd-m">00</b><span>menit</span></div><div><b id="cd-s">00</b><span>detik</span></div>
+    </div>
+    <a id="next-link" class="btn primary full" href="#">Pesan tiket</a>
+  </div>
+</section>
+<section class="sec" id="seminar">
+  <h2>Daftar seminar</h2>
+  <div class="filters">
+    <div class="chips" id="chips"></div>
+    <input type="search" id="cari" placeholder="Cari seminar atau kota…" aria-label="Cari seminar">
+  </div>
+  <div class="cards" id="cards"></div>
+</section>
+<section class="sec alt">
+  <h2>Cara memesan</h2>
+  <div class="steps">
+    <div><b>Pilih seminar</b><p>Buka detail seminar, cek jadwal dan pembicara.</p></div>
+    <div><b>Isi data & pilih tiket</b><p>Tentukan jenis tiket, jumlah, dan pakai kode promo.</p></div>
+    <div><b>Bayar</b><p>QRIS, DANA, atau cash di loket. E-tiket langsung tersimpan.</p></div>
+  </div>
+</section>
+</main>
+<footer><p>© 2027 Techno Nusantara · Panitia Seminar Nasional Teknologi</p></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script></body></html>
