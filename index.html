@@ -1,44 +1,88 @@
 <!DOCTYPE html>
-<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Techno Nusantara — Seminar Teknologi Nasional</title>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"></head>
-<body data-page="home">
-<header class="nav" id="nav"></header>
+<html lang="id" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdul Ghani — Portofolio</title>
+<meta name="description" content="Portofolio Abdul Ghani: mahasiswa Sistem Informasi, Flutter & web developer.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar"></div><canvas id="bg" aria-hidden="true"></canvas>
+<header class="nav">
+  <a href="#home" class="logo"><span>&lt;</span>AG<span>/&gt;</span></a>
+  <nav id="menu">
+    <a href="#home">Beranda</a><a href="#tentang">Tentang</a><a href="#skill">Skill</a><a href="#proyek">Proyek</a><a href="#pengalaman">Pengalaman</a><a href="#kontak">Kontak</a>
+  </nav>
+  <div class="tools"><button id="theme" aria-label="Ganti tema">🌙</button><button id="burger" aria-label="Menu">☰</button></div>
+</header>
 <main>
-<section class="hero">
-  <div>
-    <p class="chip">Seminar Nasional Teknologi 2027</p>
-    <h1>Pilih seminar teknologi yang kamu butuhkan, pesan tiketnya dalam semenit</h1>
-    <p class="lead">Empat seminar di empat kota: AI, keamanan siber, startup, dan pengembangan web. Bayar lewat QRIS, DANA, atau cash di loket.</p>
-    <a href="#seminar" class="btn primary">Lihat semua seminar</a>
-  </div>
-  <div class="count">
-    <p>Seminar terdekat</p><h3 id="next-name">—</h3>
-    <div class="timer">
-      <div><b id="cd-d">00</b><span>hari</span></div><div><b id="cd-h">00</b><span>jam</span></div>
-      <div><b id="cd-m">00</b><span>menit</span></div><div><b id="cd-s">00</b><span>detik</span></div>
+<section id="home" class="hero">
+  <div class="hero-t">
+    <p class="mono hi">Halo, saya</p>
+    <h1 id="h-nama" class="grad"></h1>
+    <p class="role">Saya seorang <span id="typed"></span><i class="cur"></i></p>
+    <p id="h-tag" class="lead"></p>
+    <div class="cta">
+      <a href="#kontak" class="btn p">Hubungi saya</a>
+      <a href="#proyek" class="btn g">Lihat proyek</a>
+      <button class="btn g" id="cv">Simpan CV (PDF)</button>
     </div>
-    <a id="next-link" class="btn primary full" href="#">Pesan tiket</a>
+  </div>
+  <div class="hero-a">
+    <div class="ring"><div class="av" id="avatar"></div></div>
+    <span class="fl f1">Flutter</span><span class="fl f2">PHP</span><span class="fl f3">JavaScript</span><span class="fl f4">MySQL</span><span class="fl f5">HTML/CSS</span>
   </div>
 </section>
-<section class="sec" id="seminar">
-  <h2>Daftar seminar</h2>
-  <div class="filters">
-    <div class="chips" id="chips"></div>
-    <input type="search" id="cari" placeholder="Cari seminar atau kota…" aria-label="Cari seminar">
+
+<section id="tentang" class="sec">
+  <p class="mono lbl">// tentang saya</p><h2>Siapa saya?</h2>
+  <div class="about">
+    <div id="about-t" class="rv"></div>
+    <div class="info rv" id="info"></div>
   </div>
+  <div class="stats rv" id="stats"></div>
+</section>
+
+<section id="skill" class="sec alt">
+  <p class="mono lbl">// keahlian</p><h2>Skill & teknologi</h2>
+  <div class="skills" id="skills"></div>
+  <p class="note">Tingkat penguasaan adalah penilaian diri saya dan terus berkembang.</p>
+</section>
+
+<section id="proyek" class="sec">
+  <p class="mono lbl">// karya</p><h2>Proyek & karya tulis</h2>
+  <div class="chips" id="chips"></div>
   <div class="cards" id="cards"></div>
 </section>
-<section class="sec alt">
-  <h2>Cara memesan</h2>
-  <div class="steps">
-    <div><b>Pilih seminar</b><p>Buka detail seminar, cek jadwal dan pembicara.</p></div>
-    <div><b>Isi data & pilih tiket</b><p>Tentukan jenis tiket, jumlah, dan pakai kode promo.</p></div>
-    <div><b>Bayar</b><p>QRIS, DANA, atau cash di loket. E-tiket langsung tersimpan.</p></div>
+
+<section id="pengalaman" class="sec alt">
+  <p class="mono lbl">// perjalanan</p><h2>Pendidikan & pengalaman</h2>
+  <ul class="tl" id="tl"></ul>
+</section>
+
+<section id="kontak" class="sec">
+  <p class="mono lbl">// kontak</p><h2>Ayo bekerja sama</h2>
+  <div class="contact">
+    <div class="rv">
+      <p class="lead" id="k-teks"></p>
+      <div class="links" id="links"></div>
+    </div>
+    <form id="form" class="rv" novalidate>
+      <label>Nama<input name="nama" autocomplete="name"><small class="err"></small></label>
+      <label>Email<input name="email" type="email" autocomplete="email"><small class="err"></small></label>
+      <label>Pesan<textarea name="pesan" rows="4"></textarea><small class="err"></small></label>
+      <button class="btn p full" type="submit">Kirim lewat email</button>
+    </form>
   </div>
 </section>
 </main>
-<footer><p>© 2027 Techno Nusantara · Panitia Seminar Nasional Teknologi</p></footer>
+<footer><p>© <span id="yr"></span> Abdul Ghani · Dibuat dengan HTML, CSS & JavaScript</p><a href="#home">↑ Kembali ke atas</a></footer>
+
+<div class="modal" id="modal" hidden><div class="box" role="dialog" aria-modal="true" aria-labelledby="m-j">
+  <button class="x" id="m-x" aria-label="Tutup">✕</button><span class="tag" id="m-k"></span>
+  <h3 id="m-j"></h3><p id="m-d"></p><h4>Fitur utama</h4><ul id="m-f"></ul><div class="tech" id="m-t"></div><a class="btn p" id="m-l" target="_blank" rel="noopener" hidden>Buka proyek</a>
+</div></div>
 <div class="toast" id="toast" role="status"></div>
-<script src="script.js"></script></body></html>
+<script src="script.js"></script>
+</body></html>
