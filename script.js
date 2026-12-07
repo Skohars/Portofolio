@@ -1,6 +1,6 @@
 const DATA = {
   nama: "Abdul Ghani",
-  foto: "foto/Foto Profil lamaran kerja.png",                       // contoh: "foto/saya.jpg" (kosong = tampil inisial)
+  foto: "Foto Profil lamaran kerja.png",                       // contoh: "foto/saya.jpg" (kosong = tampil inisial)
   roles: ["Mahasiswa Sistem Informasi", "Flutter & Web Developer", "IT Problem Solver"],
   tagline: "Mahasiswa yang suka membangun aplikasi, menganalisis sistem informasi, dan memecahkan masalah teknis dari software sampai hardware. Mencari kesempatan magang untuk belajar dan berkontribusi di dunia kerja.",
   tentang: [
